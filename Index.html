@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JoeGhettoMx | Portafolio Personal</title>
+<meta name="description" content="Portafolio personal — Técnico Especialista Sr. en Telecomunicaciones e Infraestructura de Redes.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="logo">
+    <span class="logo-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M3 12c3-4 6 4 9 0s6-4 9 0" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="3" cy="12" r="1.4" fill="currentColor" stroke="none"/>
+        <circle cx="21" cy="12" r="1.4" fill="currentColor" stroke="none"/>
+      </svg>
+    </span>
+    <span class="logo-text">Joe<em>GhettoMx</em></span>
+  </div>
+  <nav aria-label="Navegación principal">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Abrir menú</span>
+    </button>
+    <ul id="navMenu" class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ===================== INICIO ===================== -->
+  <section id="inicio" class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">// Técnico Especialista Sr. en Telecomunicaciones</p>
+        <h1>Conectividad que <span class="accent">no se cae</span> a mitad de la transmisión.</h1>
+        <p class="hero-lead">
+          Instalación, mantenimiento y puesta a punto de infraestructura de telecomunicaciones:
+          fibra óptica, data centers, cableado estructurado y redes de transporte.
+          Disponibilidad para viajar a sitio en cualquier parte del país.
+        </p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary">Hablemos de tu proyecto</a>
+          <a href="#proyectos" class="btn btn-ghost">Ver proyectos</a>
+        </div>
+      </div>
+
+      <div class="hero-signal" aria-hidden="true">
+        <div class="signal-card">
+          <p class="signal-label">ESTADO DEL ENLACE</p>
+          <div class="signal-bars">
+            <span style="--h:30%"></span>
+            <span style="--h:55%"></span>
+            <span style="--h:75%"></span>
+            <span style="--h:95%"></span>
+            <span style="--h:65%"></span>
+          </div>
+          <p class="signal-status">Enlace estable · <span id="signalValue">98.4</span>% uptime</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE MÍ ===================== -->
+  <section id="sobre-mi" class="about">
+    <p class="eyebrow center">// Sobre mí</p>
+    <h2 class="section-title center">Experiencia en campo, orden en la documentación</h2>
+
+    <article class="about-article">
+      <figure class="about-figure">
+        <svg viewBox="0 0 200 200" role="img" aria-labelledby="avatarTitle">
+          <title id="avatarTitle">Ilustración de técnico especialista en telecomunicaciones</title>
+          <circle cx="100" cy="100" r="98" fill="var(--navy)"/>
+          <circle cx="100" cy="78" r="34" fill="var(--sand)"/>
+          <path d="M40 175c8-42 40-58 60-58s52 16 60 58" fill="var(--sand)"/>
+          <circle cx="100" cy="100" r="98" fill="none" stroke="var(--signal)" stroke-width="3" stroke-dasharray="8 10"/>
+        </svg>
+        <figcaption>Técnico Especialista Sr. 
+          </figcaption>
+      </figure>
+
+      <div class="about-text">
+        <p>
+          Desde mayo de 2023 me desempeño como <strong>Técnico Especialista Sr.</strong> 
+          instalando y configurando enlaces de fibra óptica dedicados,
+          realizando pruebas de medio y dando mantenimiento a infraestructura crítica de
+          telecomunicaciones a nivel empresarial: data centers, OLTs, ODFs, racks, canalización,
+          cableado estructurado y energizado de equipos.
+        </p>
+        <p>
+          Superviso ventanas de mantenimiento en redes de transporte y transmisión, gestiono
+          documentación operativa y reportes, y aplico normativas de distintos carriers en cada
+          entrega. También coordino personal técnico, capacito equipos y controlo inventarios
+          e insumos para mantener las operaciones dentro de tiempo y presupuesto.
+        </p>
+
+        <ul class="skills-list">
+          <li>Fibra óptica &amp; pruebas OTDR</li>
+          <li>Switching &amp; routing</li>
+          <li>Data centers &amp; energía</li>
+          <li>Gestión de equipos técnicos</li>
+        </ul>
+
+        <address>
+          Guadalupe, Nuevo León, México ·
+          <a href="mailto:contacto@caribetelecom.mx">contacto@caribetelecom.mx</a> ·
+          Disponibilidad para viajar
+        </address>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===================== PROYECTOS (Canvas API) ===================== -->
+  <section id="proyectos" class="projects">
+    <p class="eyebrow center">// Proyectos</p>
+    <h2 class="section-title center">Topología de red — dibuja tu propio enlace</h2>
+    <p class="section-lead center">
+      Haz clic en el lienzo para colocar nodos (sitios) y se irán conectando en orden,
+      simulando un enlace de transporte punto a multipunto. Así se ve, a grandes rasgos,
+      el tipo de topologías con las que trabajo en campo.
+    </p>
+
+    <div class="canvas-wrap">
+      <canvas id="networkCanvas" width="900" height="420" aria-label="Lienzo interactivo de topología de red"></canvas>
+      <div class="canvas-controls">
+        <button id="clearCanvas" class="btn btn-ghost btn-small">Limpiar lienzo</button>
+        <button id="randomCanvas" class="btn btn-primary btn-small">Generar topología de ejemplo</button>
+        <span class="canvas-count">Nodos: <strong id="nodeCount">0</strong></span>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card">
+        <h3>Enlaces F.O. dedicados</h3>
+        <p>Despliegue y certificación de enlaces de fibra óptica punto a punto para clientes empresariales.</p>
+      </article>
+      <article class="project-card">
+        <h3>Modernización de Data Center</h3>
+        <p>Montaje de racks, ODFs y OLTs, más energizado redundante con UPS y rectificadores.</p>
+      </article>
+      <article class="project-card">
+        <h3>Ventanas de mantenimiento</h3>
+        <p>Ejecución de mantenimientos preventivos y correctivos sobre red de transporte sin afectar servicio.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO (Forms API + Web Storage) ===================== -->
+  <section id="contacto" class="contact">
+    <p class="eyebrow center">// Contacto</p>
+    <h2 class="section-title center">¿Tienes un proyecto de instalación o mantenimiento?</h2>
+    <p class="section-lead center">Cuéntame los detalles y te responderé a la brevedad. Tus mensajes se guardan localmente en este navegador.</p>
+
+    <div class="contact-grid">
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" minlength="3" required placeholder="Tu nombre completo">
+          <span class="error-msg" data-error-for="nombre"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" required placeholder="tucorreo@ejemplo.com">
+          <span class="error-msg" data-error-for="correo"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" placeholder="10 dígitos" required>
+          <span class="error-msg" data-error-for="telefono"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="servicio">Servicio de interés</label>
+          <select id="servicio" name="servicio" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="fibra">Instalación de fibra óptica</option>
+            <option value="datacenter">Infraestructura de data center</option>
+            <option value="cableado">Cableado estructurado</option>
+            <option value="mantenimiento">Mantenimiento preventivo/correctivo</option>
+          </select>
+          <span class="error-msg" data-error-for="servicio"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" minlength="10" required placeholder="Describe brevemente tu proyecto..."></textarea>
+          <span class="error-msg" data-error-for="mensaje"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+        <p id="formSuccess" class="form-success" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="messages-log">
+        <h3>Mensajes guardados en este navegador</h3>
+        <p class="messages-hint">Usa <code>localStorage</code> — se conservan aunque recargues la página.</p>
+        <ul id="messagesList" class="messages-list"></ul>
+        <button id="clearMessages" class="btn btn-ghost btn-small">Borrar historial guardado</button>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <p>&copy; 2026 JoeGhettoMx · Instalación y mantenimiento de telecomunicaciones</p>
+  <ul class="social-links">
+    <li><a href="#">LinkedIn</a></li>
+    <li><a href="mailto:contacto@caribetelecom.mx">Correo</a></li>
+    <li><a href="#inicio">Volver arriba ↑</a></li>
+  </ul>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
